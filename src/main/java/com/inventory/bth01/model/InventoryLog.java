@@ -15,16 +15,12 @@ public class InventoryLog {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-
     @Column(nullable = false)
     private LocalDateTime timestamp;
-
     @Column(nullable = false)
     private String username;
-
     @Column(nullable = false)
     private String action;
-
     @Column(length = 500)
     private String detail;
 }
